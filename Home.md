@@ -1,3 +1,6 @@
-Welcome to the drone-racing-league wiki!
+# Contenido
 
-[https://github.com/elle184/drone-racing-league/wiki/_new](https://github.com/elle184/drone-racing-league/wiki/_new)
+1. Documentación de la aplicación.
+2. Documento de arquitectura de la aplicación.
+3. Video de entrega.
+4. Documento de análisis de capacidad.
