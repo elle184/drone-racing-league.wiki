@@ -12,3 +12,7 @@ _Última actualización: 2024-04-21 23:34_
 [Documentación del API](https://api.postman.com/collections/33185335-8e3cf81a-b7e6-48df-905f-b38b25237c72?access_key=PMAT-01HVG186VQJAQYX3H5W1KQA153).
 ## Estrategia de pruebas
 [Estrategia de pruebas](https://github.com/elle184/drone-racing-league/files/14975117/Estrategia.de.pruebas.pdf).
+
+
+## Entrega 2 (Semana3 )
+
