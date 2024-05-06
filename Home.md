@@ -16,5 +16,6 @@ _Última actualización: 2024-04-21 23:34_
 
 ## Entrega 2 (Semana3 )
 ## ENTREGA 3 
-[Escenarios de Pruebas]()
+
+[Escenarios Pruebas](https://github.com/elle184/drone-racing-league/files/15215570/Escenarios.Pruebas.pdf)
 
