@@ -6,7 +6,8 @@
 [E2-G21-Arquitectura de la aplicación.pdf](https://github.com/elle184/drone-racing-league/files/15057672/E2-G21-Arquitectura.de.la.aplicacion.pdf)
 _Última actualización: 2024-04-21 23:34_
 
-[Escenarios.Pruebas.pdf](https://github.com/elle184/drone-racing-league/files/15215712/Escenarios.Pruebas.pdf)
+[E3-Análisis de capacidad Visión de arquitectura.pdf](https://github.com/elle184/drone-racing-league/files/15215728/E3-Analisis.de.capacidad.Vision.de.arquitectura.pdf)
+
 _Última actualización: 2024-04-25 22:50_
 
 ## Documento de análisis de capacidad
