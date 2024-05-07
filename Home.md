@@ -23,4 +23,6 @@ _Última actualización: 2024-05-05 22:50_
 ## ENTREGA 3 
 
 [Escenarios Pruebas](https://github.com/elle184/drone-racing-league/files/15215570/Escenarios.Pruebas.pdf)
+https://github.com/elle184/drone-racing-league/assets/2080035/edbd999c-894a-4a4f-9f00-82d655781899
+
 
