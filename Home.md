@@ -18,12 +18,12 @@ _Última actualización: 2024-05-05 22:50_
 ## Estrategia de pruebas
 [Estrategia de pruebas](https://github.com/elle184/drone-racing-league/files/14975117/Estrategia.de.pruebas.pdf).
 
-
-## Entrega 2 (Semana3 )
-## ENTREGA 3 
+## Entrega 3 
 
 [Escenarios Pruebas](https://github.com/elle184/drone-racing-league/files/15215570/Escenarios.Pruebas.pdf)
 
 https://github.com/elle184/drone-racing-league/assets/2080035/edbd999c-894a-4a4f-9f00-82d655781899
 
+## Entrega 4
 
+[Visión de arquitectura.pdf](https://github.com/elle184/drone-racing-league/files/15290108/Vision.de.arquitectura.pdf)
