@@ -26,4 +26,5 @@ https://github.com/elle184/drone-racing-league/assets/2080035/edbd999c-894a-4a4f
 
 ## Entrega 4
 
-[Visión de arquitectura.pdf](https://github.com/elle184/drone-racing-league/files/15290108/Vision.de.arquitectura.pdf)
+* [Visión de arquitectura.pdf](https://github.com/elle184/drone-racing-league/files/15290108/Vision.de.arquitectura.pdf)
+* [E4 - análisis de capacidad.pdf](https://github.com/elle184/drone-racing-league/files/15290187/E4.-.analisis.de.capacidad.pdf)
