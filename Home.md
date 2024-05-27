@@ -30,3 +30,9 @@ https://github.com/elle184/drone-racing-league/assets/2080035/edbd999c-894a-4a4f
 * [E4 - análisis de capacidad.pdf](https://github.com/elle184/drone-racing-league/files/15290187/E4.-.analisis.de.capacidad.pdf)
 
 https://github.com/elle184/drone-racing-league/assets/2080035/bb0d6fd8-0604-4c6c-9d09-4a970f29f69b
+
+## Entrega No. 5
+
+[E5-Análisis de capacidad.pdf](https://github.com/elle184/drone-racing-league/files/15451376/E5-Analisis.de.capacidad.pdf)
+[E5-Arquitectura de la aplicación.pdf](https://github.com/elle184/drone-racing-league/files/15451377/E5-Arquitectura.de.la.aplicacion.pdf)
+[Estrategia de pruebas.pdf](https://github.com/elle184/drone-racing-league/files/15451378/Estrategia.de.pruebas.pdf)
